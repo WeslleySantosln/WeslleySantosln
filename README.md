@@ -75,10 +75,6 @@ Organize suas tarefas de maneira simples e prática!
 
 <div align="center">
 
-<a href="https://www.youtube.com/channel/UCn-RMy79dR25JthMY1Wrd_w/featured" target="_blank">
-  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-</a>
-
 <a href="https://www.linkedin.com/in/weslley-santos-08aaa2239/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
